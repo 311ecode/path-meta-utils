@@ -4,6 +4,7 @@
   "type": "module",
   "description": "Small utility to handle ESM directory paths and output formatting.",
   "main": "index.js",
+  "types": "index.d.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
